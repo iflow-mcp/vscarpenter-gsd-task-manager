@@ -61,7 +61,6 @@
 		"@vitest/coverage-v8": "^4.0.18",
 		"autoprefixer": "^10.4.27",
 		"babel-plugin-react-compiler": "^1.0.0",
-		"baseline-browser-mapping": "^2.10.0",
 		"eslint": "^10.0.2",
 		"eslint-config-next": "16.1.6",
 		"eslint-plugin-react-hooks": "^7.0.1",
@@ -79,7 +78,6 @@
 	],
 	"overrides": {
 		"js-yaml": ">=4.1.1",
-		"baseline-browser-mapping": "^2.9.11",
 		"vite": "^7.3.0",
 		"esbuild": ">=0.25.0",
 		"@isaacs/brace-expansion": ">=5.0.1",
